@@ -1,0 +1,14 @@
+
+{
+  "name": "Minha Biblioteca",
+  "downloads": [
+    {
+      "title": "Nome do Jogo",
+      "fileSize": "5 GB",
+      "uris": [
+        "LINK_DO_ARQUIVO"
+      ],
+      "uploadDate": "2026-12-08T00:00:00.000Z"
+    }
+  ]
+}
